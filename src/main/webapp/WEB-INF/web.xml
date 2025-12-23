@@ -1,0 +1,9 @@
+<servlet>
+    <servlet-name>greeting</servlet-name>
+    <servlet-class>org.ee.practice.GreetingServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>greeting</servlet-name>
+    <url-pattern>/greeting</url-pattern>
+</servlet-mapping>
